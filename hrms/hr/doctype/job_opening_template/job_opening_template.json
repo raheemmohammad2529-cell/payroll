@@ -59,7 +59,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-12-12 12:52:12.217926",
+ "modified": "2026-03-26 16:12:56.854860",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Job Opening Template",
@@ -76,6 +76,19 @@
    "report": 1,
    "role": "System Manager",
    "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "HR User"
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
    "write": 1
   }
  ],
